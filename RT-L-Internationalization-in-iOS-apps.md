@@ -68,7 +68,7 @@
    
    Follow these tips when using Auto Layout for internationalized apps:
 
-   **Remove fixed width constraints**. Allow views that display localized text to resize. If you us
+   **Remove fixed width constraints**. Allow views that display localized text to resize. If you use
    fixed  width constraints, localized text may appear cropped in some languages.
  
    **Use intrinsic content sizes**.The default behavior for text fields and labels is to resize 
@@ -107,7 +107,7 @@
     ![](https://cloud.githubusercontent.com/assets/8409822/6431428/2fc635e6-c038-11e4-9b39-8e1af145ba74.PNG)
     
     Note that in Arabic iOS used the Arabic strings and mirrors the views automatically, but unfortunately
-    this is not work for all views such as TableView  and ToolBar, in the next tutorial we are going to
+    this does not work for all views such as TableView  and ToolBar, in the next tutorial we are going to
     handle such case.
     
 
