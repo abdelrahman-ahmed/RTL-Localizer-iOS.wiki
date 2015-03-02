@@ -21,7 +21,7 @@
 
 3. check in "Use Base Internationalization" if is not checked.
 
-   ![](https://cloud.githubusercontent.com/assets/8409822/6431377/9cb3279c-c036-11e4-8f2c-73281d6d0607.png)
+   ![](https://cloud.githubusercontent.com/assets/8409822/6438572/24b926cc-c0d3-11e4-9ba0-7dcd5f22391e.PNG)
   
 4. In the dialog that appears, specify the development language for your .storyboard and .xib files.
    Select the .storyboard and .xib files in the Resource File column and the development language in
@@ -62,8 +62,8 @@
   ![](https://cloud.githubusercontent.com/assets/8409822/6431385/a1b5d244-c036-11e4-8f62-12948152c960.png)
 
 9. Using Auto Layout
-   Use Auto Layout to lay out your views relative to each other without fixed origins, widths, and  
-   heights, so that views reposition and resize appropriately when the language or locale changes. Auto 
+   Use Auto Layout to lay out your views relative to each other without fixed origins, widths, and  heights, so
+   that views reposition and resize appropriately when the language or locale changes. Auto 
    Layout makes it possible to have one set of .storyboard and .xib files for all languages.
    
    Follow these tips when using Auto Layout for internationalized apps:
@@ -106,7 +106,7 @@
     
     ![](https://cloud.githubusercontent.com/assets/8409822/6431428/2fc635e6-c038-11e4-9b39-8e1af145ba74.PNG)
     
-    Note that in Arabic iOS used the Arabic text and mirrors the views automatically, but unfortunately
+    Note that in Arabic iOS used the Arabic strings and mirrors the views automatically, but unfortunately
     this is not work for all views such as TableView  and ToolBar, in the next tutorial we are going to
     handle such case.
     
