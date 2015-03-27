@@ -1,4 +1,4 @@
-##  Welcome to the RTL-Localize r-iOS wiki!
+##  Welcome to the RTL-Localizer-iOS wiki!
 ### Support RTL Languages using Base internationalization
 
  Base internationalization separates user-facing strings from .storyboard and .xib files. It 
