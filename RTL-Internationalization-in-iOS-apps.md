@@ -102,7 +102,7 @@
 11. Test Layout in Arabic setting
    ![](https://cloud.githubusercontent.com/assets/8409822/6431389/a471bea8-c036-11e4-923d-d85a693a69ef.png)
 
-12. Run the project on a device (on  simulator will not work)
+12. Run the project
     
     ![](https://cloud.githubusercontent.com/assets/8409822/6431428/2fc635e6-c038-11e4-9b39-8e1af145ba74.PNG)
     
